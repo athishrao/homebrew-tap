@@ -22,6 +22,7 @@ class Blindghost < Formula
 
   def install
     bin.install "blindghost"
+    bin.install "ner_worker" if OS.mac?
   end
 
   test do
