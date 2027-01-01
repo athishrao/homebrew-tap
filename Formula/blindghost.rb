@@ -5,18 +5,18 @@ class Blindghost < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/athishrao/blindghost/releases/download/v0.2.1/blindghost-aarch64-apple-darwin.tar.gz"
-      sha256 "ad296e73e3e682ace7eb34c01d568939d484f3cbb1f7122d2537444f16b2ea72"
+      url "https://github.com/athishrao/blindghost/releases/download/v0.4.0/blindghost-aarch64-apple-darwin.tar.gz"
+      sha256 "ac78c6fd117ec5f30f1165e23560abc4e80b6e739e5c92528b2eeffb6f84f315"
     else
-      url "https://github.com/athishrao/blindghost/releases/download/v0.2.1/blindghost-x86_64-apple-darwin.tar.gz"
-      sha256 "68674021ed89cd70cd6339021da92d948d844ab78b478e6f64611efcea87447c"
+      url "https://github.com/athishrao/blindghost/releases/download/v0.4.0/blindghost-x86_64-apple-darwin.tar.gz"
+      sha256 "ecbe43c866cf1aaf235f78750844fb8265c62e8fb13947e311569f133ff0d006"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/athishrao/blindghost/releases/download/v0.2.1/blindghost-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d86a6afee3f38c345b1d04b0600a3094dbaf0fabe93f2c941bc7e97ac5ebed2d"
+      url "https://github.com/athishrao/blindghost/releases/download/v0.4.0/blindghost-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a78ff589751ca35c8ef459969d57ca172d123db6b7bd958a0153e815ebc8ada8"
     end
   end
 
